@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://levelvisionai.com/sitemap.xml

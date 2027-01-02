@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getcomboai.com/sitemap.xml
